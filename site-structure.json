@@ -1,0 +1,245 @@
+{
+  "site": "عربي - أ.محمد صلاح",
+  "teacher": "أ.محمد صلاح",
+  "subject": "اللغة العربية",
+  "scope": "مراجعة 4.1 (مهمة الأسبوع الأول) + المحاضرات 13 و14 و15",
+  "encoding": "300p 534x300 h264 CRF19 AAC64k faststart",
+  "lessons": [
+    {
+      "code": "4X1A",
+      "title": "مهمة الأسبوع الأول",
+      "lesson_id": "9a029453-288a-42ac-865f-fc2a54dbdf6e",
+      "parts": [
+        {
+          "n": 1,
+          "title": "مقدمة الـأسبوع الـأول| مراجعة أربعة واحد | محمد صلاح 3ث",
+          "file": "M4_ARB_4X1A_P01_300p.mp4",
+          "bytes": 24394818,
+          "duration_s": 239.723,
+          "status": "hosted"
+        },
+        {
+          "n": 2,
+          "title": "مراجعة أربعة واحد | النحو: الوحدة الثالثة | محمد صلاح 3ث",
+          "file": "M4_ARB_4X1A_P02_300p.mp4",
+          "bytes": 567572663,
+          "duration_s": 10297.989,
+          "status": "pending"
+        },
+        {
+          "n": 3,
+          "title": "مراجعة أربعة واحد | الأدب: المدرسة الكلاسيكية | محمد صلاح 3ث",
+          "file": "M4_ARB_4X1A_P03_300p.mp4",
+          "bytes": 118529863,
+          "duration_s": 1797.057,
+          "status": "hosted"
+        },
+        {
+          "n": 4,
+          "title": "الأدب | المدرسة الكلاسيكية (بشكل مختلف) | مراجعة 4.1 – اليوم الأول | محمد صلاح 3ث",
+          "file": "M4_ARB_4X1A_P04_300p.mp4",
+          "bytes": 73673006,
+          "duration_s": 952.015,
+          "status": "hosted"
+        },
+        {
+          "n": 5,
+          "title": "مراجعة أربعة واحد | البلاغة: التشبيه والاستعارة | محمد صلاح 3ث",
+          "file": "M4_ARB_4X1A_P05_300p.mp4",
+          "bytes": 163515968,
+          "duration_s": 2686.567,
+          "status": "hosted"
+        },
+        {
+          "n": 6,
+          "title": "مراجعة أربعة واحد | التعبير: أنماط التفصيلات | محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "cdn-blocked"
+        },
+        {
+          "n": 7,
+          "title": "تدريبات النحو مراجعة أربعة واحد - الـأسبوع الـأول - محمد صلاح 3ث",
+          "file": "M4_ARB_4X1A_P07_300p.mp4",
+          "bytes": 112741892,
+          "duration_s": 4338.127,
+          "status": "hosted"
+        },
+        {
+          "n": 8,
+          "title": "تدريبات الأدب مراجعة أربعة واحد - الـأسبوع الـأول - محمد صلاح 3ث",
+          "file": "M4_ARB_4X1A_P08_300p.mp4",
+          "bytes": 39532749,
+          "duration_s": 1533.905,
+          "status": "hosted"
+        },
+        {
+          "n": 9,
+          "title": "تدريبات (النصوص,البلاغة,القراءة ,التعبير )مراجعة أربعة واحد - الـأسبوع الـأول - محمد صلاح 3ث",
+          "file": "M4_ARB_4X1A_P09_300p.mp4",
+          "bytes": 96791546,
+          "duration_s": 3409.114,
+          "status": "hosted"
+        }
+      ]
+    },
+    {
+      "code": "L13",
+      "title": "المحاضرة الثالثة عشرة",
+      "lesson_id": "472ed3b9-7d58-443a-9195-49c74fa361c1",
+      "parts": [
+        {
+          "n": 1,
+          "title": "مقدمة المحاضرة الـثالثة عشرة – محمد صلاح 3 ث 🤎",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 2,
+          "title": "النحو - الهمزة المتطرفة والمتفرقات - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 3,
+          "title": "النحو - أسلوب التعجب - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 4,
+          "title": "البلاغة - أسلوب التوكيد والقصر - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 5,
+          "title": "التعبير - نمط نهاية القصة - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 6,
+          "title": "تدريبات الحصة - المحاضرة الـثالثة عشرة - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 7,
+          "title": "حــل الواجب _المحاضرة الثالثة عشرة _ محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "code": "L14",
+      "title": "المحاضرة الرابعة عشرة",
+      "lesson_id": "e7ed6148-1d4e-453d-9d7b-e999741eaa33",
+      "parts": [
+        {
+          "n": 1,
+          "title": "مقدمة المحاضرة الـرابعة عشرة – محمد صلاح 3 ث 🤎",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 2,
+          "title": "النحو - المفعول به والفعل اللازم والمتعدي - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 3,
+          "title": "النحو - الظرف - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 4,
+          "title": "الأدب - مدرسة أبولو - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 5,
+          "title": "القصة - الفصل العاشر والحادي عشر - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 6,
+          "title": "تدريبات الحصة - المحاضرة الـرابعة عشرة - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 7,
+          "title": "حــل الواجب _المحاضرة الرابعة عشرة _ محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "code": "L15",
+      "title": "المحاضرة الخامسة عشرة",
+      "lesson_id": "ba20d77b-eaf5-4c14-ab8b-19e51aef3a3c",
+      "parts": [
+        {
+          "n": 1,
+          "title": "النحو - المفعول لأجله ومعه - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 2,
+          "title": "النحو - المفعول المطلق ونائبه - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        },
+        {
+          "n": 3,
+          "title": "التعبير - نمط الكنايات - محمد صلاح 3ث",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "status": "pending"
+        }
+      ]
+    }
+  ]
+}
