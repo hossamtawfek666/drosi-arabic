@@ -127,7 +127,7 @@
           "file": null,
           "bytes": null,
           "duration_s": null,
-          "status": "pending"
+          "status": "cdn-blocked"
         },
         {
           "n": 6,
@@ -135,7 +135,7 @@
           "file": null,
           "bytes": null,
           "duration_s": null,
-          "status": "pending"
+          "status": "cdn-blocked"
         },
         {
           "n": 7,
@@ -143,7 +143,7 @@
           "file": null,
           "bytes": null,
           "duration_s": null,
-          "status": "pending"
+          "status": "cdn-blocked"
         }
       ]
     },
@@ -221,7 +221,7 @@
           "file": null,
           "bytes": null,
           "duration_s": null,
-          "status": "pending"
+          "status": "cdn-blocked"
         },
         {
           "n": 2,
