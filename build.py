@@ -1,5 +1,6 @@
-import json, html
-s = json.load(open('/workspace/arabic/site-structure.json'))
+import json, html, os
+HERE = os.path.dirname(os.path.abspath(__file__))
+s = json.load(open(os.path.join(HERE,'site-structure.json')))
 REPO = "https://github.com/hossamtawfek666/drosi-arabic/releases/download/videos-v1/"
 counts = {'hosted':0,'pending':0,'blocked':0}
 secs = []
@@ -58,5 +59,5 @@ if counts['blocked']:
             'مش من الصفحة، والملف مش موجود عندي. بتتجرب تاني كل شوية، وأول ما تنزل بتتضاف هنا على طول.</p>')
 pdf_note = ('<p class="note">17 ملف في محاضرات 13 و14 و15، السيرفر رافض ينزّلهم، وأول ما يوصلوا بيتضافوا هنا.</p>')
 out = head + '<body>\n' + hdr + '<div class="wrap">' + note + pdf_note + ''.join(secs) + '</div>\n</body></html>\n'
-open('/workspace/arabic/index.html','w',encoding='utf-8').write(out)
+open(os.path.join(HERE,'index.html'),'w',encoding='utf-8').write(out)
 print(counts, len(out))
